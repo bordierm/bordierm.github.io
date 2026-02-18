@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- saved from url=(0233)file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html -->
+<!-- saved from url=(0221)file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html -->
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com/">
   <link href="./index_files/css2" rel="stylesheet">
   <style>
-    /* ─── Reset & Variables ─────────────────────────────────────── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -25,353 +24,116 @@
     }
 
     html { scroll-behavior: smooth; font-size: 16px; }
-
-    body {
-      font-family: var(--font-sans);
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
+    body { font-family: var(--font-sans); background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
     a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; }
 
-    /* ─── Nav ──────────────────────────────────────────────────── */
+    /* Nav */
     nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
       padding: 1.25rem 2.5rem;
-      background: rgba(249, 247, 244, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.3s;
+      background: rgba(249,247,244,0.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent; transition: border-color 0.3s;
     }
     nav.scrolled { border-bottom-color: var(--border); }
-
-    .nav-logo {
-      font-weight: 600; font-size: 0.95rem; letter-spacing: -0.01em;
-    }
+    .nav-logo { font-weight: 600; font-size: 0.95rem; letter-spacing: -0.01em; }
     .nav-logo span { color: var(--accent); }
-
-    .nav-links {
-      display: flex; gap: 2.25rem; list-style: none;
-    }
-    .nav-links a {
-      font-size: 0.875rem; font-weight: 500; color: var(--muted);
-      transition: color 0.2s;
-    }
+    .nav-links { display: flex; gap: 2.25rem; list-style: none; }
+    .nav-links a { font-size: 0.875rem; font-weight: 500; color: var(--muted); transition: color 0.2s; }
     .nav-links a:hover { color: var(--text); }
-
-    .nav-cta {
-      font-size: 0.875rem; font-weight: 600;
-      color: var(--accent); border: 1.5px solid var(--accent);
-      padding: 0.45rem 1.1rem; border-radius: 999px;
-      transition: background 0.2s, color 0.2s;
-    }
+    .nav-cta { font-size: 0.875rem; font-weight: 600; color: var(--accent); border: 1.5px solid var(--accent); padding: 0.45rem 1.1rem; border-radius: 999px; transition: background 0.2s, color 0.2s; }
     .nav-cta:hover { background: var(--accent); color: #fff; }
 
-    /* ─── Hero ─────────────────────────────────────────────────── */
-    .hero {
-      min-height: 100svh;
-      display: flex; flex-direction: column;
-      justify-content: center; align-items: flex-start;
-      padding: 8rem 2.5rem 5rem;
-      max-width: var(--max); margin: 0 auto;
-    }
-
-    .hero-eyebrow {
-      display: flex; align-items: center; gap: 0.6rem;
-      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--accent);
-      margin-bottom: 1.5rem;
-      opacity: 0; animation: fadeUp 0.6s 0.1s ease forwards;
-    }
-    .hero-eyebrow-dot {
-      width: 7px; height: 7px; border-radius: 50%;
-      background: var(--accent);
-      animation: pulse 2s infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
-    }
-
-    .hero-name {
-      font-family: var(--font-disp);
-      font-size: clamp(3.5rem, 8vw, 7rem);
-      line-height: 1.0; letter-spacing: -0.02em;
-      margin-bottom: 1.5rem;
-      opacity: 0; animation: fadeUp 0.6s 0.2s ease forwards;
-    }
-
-    .hero-headline {
-      font-size: clamp(1.05rem, 2.1vw, 1.3rem);
-      font-weight: 400; color: var(--muted);
-      max-width: 600px; line-height: 1.65;
-      margin-bottom: 1.25rem;
-      opacity: 0; animation: fadeUp 0.6s 0.32s ease forwards;
-    }
+    /* Hero */
+    .hero { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 8rem 2.5rem 5rem; max-width: var(--max); margin: 0 auto; }
+    .hero-eyebrow { display: flex; align-items: center; gap: 0.6rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 0.6s 0.1s ease forwards; }
+    .hero-eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+    .hero-name { font-family: var(--font-disp); font-size: clamp(3.5rem,8vw,7rem); line-height: 1.0; letter-spacing: -0.02em; margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 0.6s 0.2s ease forwards; }
+    .hero-headline { font-size: clamp(1.05rem,2.1vw,1.3rem); font-weight: 400; color: var(--muted); max-width: 600px; line-height: 1.65; margin-bottom: 1.25rem; opacity: 0; animation: fadeUp 0.6s 0.32s ease forwards; }
     .hero-headline strong { color: var(--text); font-weight: 600; }
-
-    .hero-path {
-      display: flex; align-items: center; gap: 0.5rem;
-      flex-wrap: wrap; margin-bottom: 2.75rem;
-      opacity: 0; animation: fadeUp 0.6s 0.42s ease forwards;
-    }
-    .hero-path-step {
-      font-size: 0.8rem; font-weight: 600;
-      background: var(--bg-card); border: 1px solid var(--border);
-      padding: 0.3rem 0.85rem; border-radius: 999px; color: var(--text);
-    }
-    .hero-path-arrow {
-      color: var(--muted); font-size: 0.85rem;
-    }
-    .hero-path-step.current {
-      background: var(--accent-lt); border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .hero-actions {
-      display: flex; gap: 1rem; flex-wrap: wrap;
-      opacity: 0; animation: fadeUp 0.6s 0.52s ease forwards;
-    }
-
-    .btn-primary {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      background: var(--accent); color: #fff;
-      padding: 0.8rem 1.75rem; border-radius: 999px;
-      font-weight: 600; font-size: 0.9rem;
-      transition: opacity 0.2s, transform 0.2s;
-    }
+    .hero-path { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2.75rem; opacity: 0; animation: fadeUp 0.6s 0.42s ease forwards; }
+    .hero-path-step { font-size: 0.8rem; font-weight: 600; background: var(--bg-card); border: 1px solid var(--border); padding: 0.3rem 0.85rem; border-radius: 999px; color: var(--text); }
+    .hero-path-arrow { color: var(--muted); font-size: 0.85rem; }
+    .hero-path-step.current { background: var(--accent-lt); border-color: var(--accent); color: var(--accent); }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; opacity: 0; animation: fadeUp 0.6s 0.52s ease forwards; }
+    .btn-primary { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--accent); color: #fff; padding: 0.8rem 1.75rem; border-radius: 999px; font-weight: 600; font-size: 0.9rem; transition: opacity 0.2s, transform 0.2s; }
     .btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
-
-    .btn-ghost {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      border: 1.5px solid var(--border); color: var(--text);
-      padding: 0.8rem 1.75rem; border-radius: 999px;
-      font-weight: 500; font-size: 0.9rem;
-      transition: border-color 0.2s, transform 0.2s;
-    }
+    .btn-ghost { display: inline-flex; align-items: center; gap: 0.5rem; border: 1.5px solid var(--border); color: var(--text); padding: 0.8rem 1.75rem; border-radius: 999px; font-weight: 500; font-size: 0.9rem; transition: border-color 0.2s, transform 0.2s; }
     .btn-ghost:hover { border-color: var(--text); transform: translateY(-1px); }
 
-    /* ─── Section base ─────────────────────────────────────────── */
+    /* Sections */
     section { padding: 6rem 2.5rem; }
     .section-inner { max-width: var(--max); margin: 0 auto; }
-
-    .section-label {
-      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em;
-      text-transform: uppercase; color: var(--accent);
-      margin-bottom: 1rem;
-    }
-    .section-title {
-      font-family: var(--font-disp);
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1.1; letter-spacing: -0.02em;
-      margin-bottom: 1.25rem;
-    }
-    .section-sub {
-      font-size: 1.05rem; color: var(--muted);
-      max-width: 560px; line-height: 1.65;
-      margin-bottom: 3.5rem;
-    }
+    .section-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+    .section-title { font-family: var(--font-disp); font-size: clamp(2rem,4vw,3rem); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.25rem; }
+    .section-sub { font-size: 1.05rem; color: var(--muted); max-width: 560px; line-height: 1.65; margin-bottom: 3.5rem; }
     .divider { border: none; border-top: 1px solid var(--border); }
 
-    /* ─── Achievements ─────────────────────────────────────────── */
-    .achievements-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 1.25rem;
-    }
-    .achievement-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem 2rem 1.75rem;
-      position: relative; overflow: hidden;
-      transition: box-shadow 0.25s, transform 0.25s;
-    }
-    .achievement-card:hover {
-      box-shadow: 0 12px 40px rgba(0,0,0,0.08);
-      transform: translateY(-2px);
-    }
-    .achievement-card::before {
-      content: '';
-      position: absolute; top: 0; left: 0; right: 0; height: 3px;
-      background: var(--accent);
-    }
-    .achievement-number {
-      font-family: var(--font-disp);
-      font-size: 3rem; color: var(--text); line-height: 1;
-      margin-bottom: 0.5rem;
-    }
-    .achievement-label {
-      font-size: 0.875rem; color: var(--muted); font-weight: 500;
-      line-height: 1.5;
-    }
+    /* Achievement cards */
+    .achievements-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap: 1.25rem; }
+    .achievement-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem 2rem 1.75rem; position: relative; overflow: hidden; transition: box-shadow 0.25s, transform 0.25s; }
+    .achievement-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.08); transform: translateY(-2px); }
+    .achievement-card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--accent); }
+    .achievement-number { font-family: var(--font-disp); font-size: 3rem; color: var(--text); line-height: 1; margin-bottom: 0.5rem; }
+    .achievement-label { font-size: 0.875rem; color: var(--muted); font-weight: 500; line-height: 1.5; }
 
-    /* ─── Experience ────────────────────────────────────────────── */
-    .experience-list {
-      display: flex; flex-direction: column; gap: 1.5rem;
-    }
-    .exp-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem 2.25rem;
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 0.4rem 2rem;
-      align-items: start;
-      transition: box-shadow 0.25s;
-    }
+    /* Experience */
+    .experience-list { display: flex; flex-direction: column; gap: 1.5rem; }
+    .exp-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem 2.25rem; display: grid; grid-template-columns: 1fr auto; gap: 0.4rem 2rem; align-items: start; transition: box-shadow 0.25s; }
     .exp-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.07); }
-
-    .exp-title {
-      font-weight: 700; font-size: 1.05rem;
-    }
-    .exp-company {
-      font-size: 0.9rem; color: var(--accent); font-weight: 600;
-      margin-bottom: 0.75rem;
-    }
-    .exp-period {
-      font-size: 0.8rem; color: var(--muted); font-weight: 500;
-      white-space: nowrap; padding-top: 0.2rem;
-      grid-column: 2; grid-row: 1;
-    }
-    .exp-desc {
-      font-size: 0.925rem; color: var(--muted); line-height: 1.7;
-      grid-column: 1;
-    }
-    .exp-tags {
-      display: flex; gap: 0.5rem; flex-wrap: wrap;
-      margin-top: 1rem; grid-column: 1 / -1;
-    }
-    .tag {
-      font-size: 0.75rem; font-weight: 600;
-      background: var(--accent-lt); color: var(--accent);
-      padding: 0.25rem 0.75rem; border-radius: 999px;
-    }
-    .tag-neutral {
-      font-size: 0.75rem; font-weight: 600;
-      background: #F3F4F6; color: #374151;
-      padding: 0.25rem 0.75rem; border-radius: 999px;
-    }
-
-    /* progression indicator */
-    .exp-progression {
-      grid-column: 1 / -1;
-      display: flex; align-items: center; gap: 0.5rem;
-      margin-bottom: 0.75rem; flex-wrap: wrap;
-    }
-    .prog-step {
-      font-size: 0.78rem; font-weight: 600; color: var(--muted);
-      padding: 0.2rem 0.65rem; border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-    }
-    .prog-step.active {
-      color: var(--accent); border-color: var(--accent);
-      background: var(--accent-lt);
-    }
+    .exp-title { font-weight: 700; font-size: 1.05rem; }
+    .exp-company { font-size: 0.9rem; color: var(--accent); font-weight: 600; margin-bottom: 0.75rem; }
+    .exp-period { font-size: 0.8rem; color: var(--muted); font-weight: 500; white-space: nowrap; padding-top: 0.2rem; grid-column: 2; grid-row: 1; }
+    .exp-desc { font-size: 0.925rem; color: var(--muted); line-height: 1.7; grid-column: 1; }
+    .exp-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; grid-column: 1/-1; }
+    .tag { font-size: 0.75rem; font-weight: 600; background: var(--accent-lt); color: var(--accent); padding: 0.25rem 0.75rem; border-radius: 999px; }
+    .tag-neutral { font-size: 0.75rem; font-weight: 600; background: #F3F4F6; color: #374151; padding: 0.25rem 0.75rem; border-radius: 999px; }
+    .exp-progression { grid-column: 1/-1; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; flex-wrap: wrap; }
+    .prog-step { font-size: 0.78rem; font-weight: 600; color: var(--muted); padding: 0.2rem 0.65rem; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); }
+    .prog-step.active { color: var(--accent); border-color: var(--accent); background: var(--accent-lt); }
     .prog-arrow { color: var(--border); font-size: 0.75rem; }
 
-    /* ─── Skills ────────────────────────────────────────────────── */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-      gap: 1rem;
-    }
-    .skill-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.25rem 1.5rem;
-      display: flex; align-items: center; gap: 0.85rem;
-      transition: border-color 0.2s, transform 0.2s;
-    }
+    /* Skills */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(195px,1fr)); gap: 1rem; }
+    .skill-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; display: flex; align-items: center; gap: 0.85rem; transition: border-color 0.2s, transform 0.2s; }
     .skill-item:hover { border-color: var(--accent); transform: translateY(-1px); }
-    .skill-icon {
-      width: 38px; height: 38px; border-radius: 10px;
-      background: var(--accent-lt);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.15rem; flex-shrink: 0;
-    }
+    .skill-icon { width: 38px; height: 38px; border-radius: 10px; background: var(--accent-lt); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; flex-shrink: 0; }
     .skill-name { font-weight: 600; font-size: 0.875rem; }
-    .skill-sub  { font-size: 0.75rem; color: var(--muted); margin-top: 0.1rem; }
+    .skill-sub { font-size: 0.75rem; color: var(--muted); margin-top: 0.1rem; }
 
-    /* ─── Why Anthropic ─────────────────────────────────────────── */
-    .why {
-      background: var(--text); color: #fff;
-    }
+    /* Why Anthropic */
+    .why { background: var(--text); color: #fff; }
     .why .section-label { color: #C96442; }
     .why .section-title { color: #fff; }
-    .why .section-sub   { color: rgba(255,255,255,0.55); max-width: 620px; }
-
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
-    }
-    .why-card {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: var(--radius);
-      padding: 1.75rem 2rem;
-      transition: background 0.2s;
-    }
+    .why .section-sub { color: rgba(255,255,255,0.55); max-width: 620px; }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 1.5rem; }
+    .why-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 1.75rem 2rem; transition: background 0.2s; }
     .why-card:hover { background: rgba(255,255,255,0.1); }
     .why-card-icon { font-size: 1.6rem; margin-bottom: 1rem; }
-    .why-card h3 {
-      font-weight: 600; font-size: 1rem;
-      margin-bottom: 0.5rem; color: #fff;
-    }
-    .why-card p {
-      font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.65;
-    }
+    .why-card h3 { font-weight: 600; font-size: 1rem; margin-bottom: 0.5rem; color: #fff; }
+    .why-card p { font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.65; }
 
-    /* ─── Contact ───────────────────────────────────────────────── */
-    .contact {
-      background: linear-gradient(135deg, var(--accent-lt) 0%, #FAF9F4 100%);
-      border-top: 1px solid var(--border);
-    }
+    /* Contact */
+    .contact { background: linear-gradient(135deg,var(--accent-lt) 0%,#FAF9F4 100%); border-top: 1px solid var(--border); }
     .contact-inner { max-width: 680px; margin: 0 auto; text-align: center; }
     .contact .section-title { margin-bottom: 1rem; }
-    .contact-body {
-      font-size: 1.05rem; color: var(--muted);
-      margin-bottom: 2.5rem; line-height: 1.7;
-    }
-    .contact-actions {
-      display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
-    }
-    .contact-email {
-      font-size: 0.875rem; color: var(--muted); margin-top: 1.5rem;
-    }
+    .contact-body { font-size: 1.05rem; color: var(--muted); margin-bottom: 2.5rem; line-height: 1.7; }
+    .contact-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .contact-email { font-size: 0.875rem; color: var(--muted); margin-top: 1.5rem; }
     .contact-email a { color: var(--accent); font-weight: 600; }
 
-    /* ─── Footer ────────────────────────────────────────────────── */
-    footer {
-      background: var(--text); color: rgba(255,255,255,0.35);
-      padding: 2rem 2.5rem;
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 0.8rem;
-      flex-wrap: wrap; gap: 0.75rem;
-    }
+    /* Footer */
+    footer { background: var(--text); color: rgba(255,255,255,0.35); padding: 2rem 2.5rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; flex-wrap: wrap; gap: 0.75rem; }
     footer .footer-name { color: rgba(255,255,255,0.7); font-weight: 500; }
 
-    /* ─── Animations ────────────────────────────────────────────── */
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(22px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    .reveal {
-      opacity: 0; transform: translateY(24px);
-      transition: opacity 0.55s ease, transform 0.55s ease;
-    }
+    /* Animations */
+    @keyframes fadeUp { from{opacity:0;transform:translateY(22px)} to{opacity:1;transform:translateY(0)} }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.55s ease, transform 0.55s ease; }
     .reveal.visible { opacity: 1; transform: none; }
 
-    /* ─── Responsive ────────────────────────────────────────────── */
-    @media (max-width: 700px) {
+    /* Responsive */
+    @media (max-width:700px) {
       nav { padding: 1rem 1.25rem; }
       .nav-links { display: none; }
       section { padding: 4rem 1.25rem; }
@@ -383,19 +145,18 @@
 </head>
 <body>
 
-<!-- ═══ NAV ═══════════════════════════════════════════════════════ -->
 <nav id="nav" class="">
   <div class="nav-logo">M<span>.</span>Bordieri</div>
   <ul class="nav-links">
-    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html#achievements">Career</a></li>
-    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html#experience">Experience</a></li>
-    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html#skills">Skills</a></li>
-    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html#why">Why Anthropic</a></li>
+    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html#achievements">Career</a></li>
+    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html#experience">Experience</a></li>
+    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html#skills">Skills</a></li>
+    <li><a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html#why">Why Anthropic</a></li>
   </ul>
-  <a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html#contact" class="nav-cta">Let's Connect</a>
+  <a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html#contact" class="nav-cta">Let's Connect</a>
 </nav>
 
-<!-- ═══ HERO ═══════════════════════════════════════════════════════ -->
+<!-- Hero -->
 <section class="hero" aria-label="Introduction">
   <div class="hero-eyebrow">
     <span class="hero-eyebrow-dot"></span>
@@ -406,36 +167,32 @@
     <strong>Sales &amp; marketing executive with a rare creative origin story.</strong><br>
     I started as an editor and brand storyteller, built expertise in marketing and content strategy, and evolved into an enterprise sales leader at LinkedIn — managing accounts like Apple, AT&amp;T, and Salesforce.
   </p>
-
   <div class="hero-path">
     <span class="hero-path-step">Creative &amp; Editorial</span>
     <span class="hero-path-arrow">→</span>
     <span class="hero-path-step">Brand &amp; Marketing</span>
     <span class="hero-path-arrow">→</span>
-    <span class="hero-path-step">Marketing Consulting</span>
+    <span class="hero-path-step">B2B &amp; Lead Gen</span>
     <span class="hero-path-arrow">→</span>
     <span class="hero-path-step current">Enterprise Sales</span>
   </div>
-
   <div class="hero-actions">
-    <a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html#contact" class="btn-primary">
+    <a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html#contact" class="btn-primary">
       Get in touch
       <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>
     </a>
-    <a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/michael-abordieri.html#experience" class="btn-ghost">View my work</a>
+    <a href="file:///Users/mbordier/Library/Application%20Support/Claude/local-agent-mode-sessions/fab614cc-6fe8-4224-979e-f1d2dbe0fb37/c346f0ba-b0e3-418e-9d1c-3ca78dc00933/local_d0909290-8c15-42f7-a753-bd91c5204065/outputs/index.html#experience" class="btn-ghost">View my work</a>
   </div>
 </section>
 
 <hr class="divider">
 
-<!-- ═══ ACHIEVEMENTS ═══════════════════════════════════════════════ -->
+<!-- Achievements -->
 <section id="achievements">
   <div class="section-inner">
     <div class="section-label reveal visible" style="transition-delay: 0ms;">Career snapshot</div>
     <h2 class="section-title reveal visible" style="transition-delay: 65ms;">A decade of building,<br>creating, and closing</h2>
-    <p class="section-sub reveal visible" style="transition-delay: 130ms;">
-      From editorial rooms to Fortune 500 sales floors — a career that bridges the creative and commercial in ways most people never get to experience.
-    </p>
+    <p class="section-sub reveal visible" style="transition-delay: 130ms;">From editorial rooms to Fortune 500 sales floors — a career that bridges the creative and commercial in ways most people never get to experience.</p>
     <div class="achievements-grid">
       <div class="achievement-card reveal visible" style="transition-delay: 195ms;">
         <div class="achievement-number">6+</div>
@@ -447,7 +204,7 @@
       </div>
       <div class="achievement-card reveal visible" style="transition-delay: 65ms;">
         <div class="achievement-number">10+</div>
-        <div class="achievement-label">Years spanning editorial, branded content, marketing consulting, and enterprise sales</div>
+        <div class="achievement-label">Years spanning editorial, branded content, B2B marketing, and enterprise sales</div>
       </div>
       <div class="achievement-card reveal visible" style="transition-delay: 130ms;">
         <div class="achievement-number">3×</div>
@@ -459,14 +216,12 @@
 
 <hr class="divider">
 
-<!-- ═══ EXPERIENCE ═════════════════════════════════════════════════ -->
+<!-- Experience -->
 <section id="experience">
   <div class="section-inner">
     <div class="section-label reveal visible" style="transition-delay: 195ms;">Career trajectory</div>
     <h2 class="section-title reveal visible" style="transition-delay: 0ms;">Where I've led</h2>
-    <p class="section-sub reveal visible" style="transition-delay: 65ms;">
-      A deliberate evolution — from creative craft to commercial impact — across media, brand strategy, and enterprise technology sales.
-    </p>
+    <p class="section-sub reveal visible" style="transition-delay: 65ms;">A deliberate evolution — from creative craft to commercial impact — across media, brand strategy, B2B marketing, and enterprise technology sales.</p>
     <div class="experience-list">
 
       <!-- LinkedIn -->
@@ -474,7 +229,6 @@
         <div>
           <div class="exp-title">Strategic Account Director</div>
           <div class="exp-company">LinkedIn · Los Angeles, CA</div>
-
           <div class="exp-progression">
             <span class="prog-step">Sr. Content Solutions Consultant</span>
             <span class="prog-arrow">→</span>
@@ -482,7 +236,6 @@
             <span class="prog-arrow">→</span>
             <span class="prog-step active">Strategic Account Director</span>
           </div>
-
           <div class="exp-desc">
             Promoted three times over six-plus years at LinkedIn, culminating in leading strategic enterprise relationships with some of the world's most recognized companies — including Apple, AT&amp;T, and Salesforce. Entered LinkedIn on the consulting and content solutions side, then transitioned fully into enterprise sales, where I've built deep executive relationships, driven significant revenue growth, and consistently overperformed against quota. My content background gives me an edge: I understand how buyers think, how to build trust, and how to craft narratives that move deals forward.
           </div>
@@ -496,31 +249,36 @@
         <div class="exp-period">Dec 2019 — Present</div>
       </div>
 
-      <!-- BDG / Bustle -->
+      <!-- WayUp -->
       <div class="exp-card reveal visible" style="transition-delay: 195ms;">
         <div>
-          <div class="exp-title">Director, Employer Brand Solutions</div>
-          <div class="exp-company">BDG (Bustle Digital Group) · New York, NY</div>
+          <div class="exp-title">VP, B2B Marketing, Employer Brand &amp; Lead Gen</div>
+          <div class="exp-company">WayUp · New York, NY</div>
+          <div class="exp-progression">
+            <span class="prog-step">Director, Employer Branding</span>
+            <span class="prog-arrow">→</span>
+            <span class="prog-step active">VP, B2B Marketing, Employer Brand &amp; Lead Gen</span>
+          </div>
           <div class="exp-desc">
-            Led employer brand sales and strategy for one of the fastest-growing digital media companies, following Elite Daily's acquisition by Bustle. Developed and sold integrated branded content packages to companies looking to reach younger, highly engaged audiences. Built and managed the employer brand practice from the ground up, helping major clients tell authentic workforce stories that drove real recruitment outcomes.
+            Joined WayUp as Director of Employer Branding and was promoted to VP within a year, taking on full ownership of B2B marketing, employer brand strategy, and lead generation. WayUp connects top employers with early-career talent — a mission that put me at the intersection of recruitment marketing, demand generation, and brand storytelling at scale. Built and led programs that helped major employers reach and convert the next generation of workforce talent.
           </div>
           <div class="exp-tags">
+            <span class="tag">B2B Marketing</span>
             <span class="tag">Employer Branding</span>
-            <span class="tag">Branded Content</span>
-            <span class="tag">Brand Strategy</span>
-            <span class="tag">Media Sales</span>
+            <span class="tag">Lead Generation</span>
+            <span class="tag">Demand Generation</span>
           </div>
         </div>
         <div class="exp-period">2017 — 2019</div>
       </div>
 
-      <!-- Elite Daily -->
+      <!-- Elite Daily / BDG -->
       <div class="exp-card reveal visible" style="transition-delay: 0ms;">
         <div>
           <div class="exp-title">Director of Branded Content</div>
-          <div class="exp-company">Elite Daily · New York, NY</div>
+          <div class="exp-company">Elite Daily / BDG · New York, NY</div>
           <div class="exp-desc">
-            Oversaw Elite Daily's full branded content operation — from pre-sale ideation to post-sale execution. Led market strategy and new product ideation, creating first-to-market content formats and partnership models. Earlier in my tenure, worked as Senior Editor before moving into a commercial leadership role, a transition that defined my career: I learned that the best salespeople and marketers are the ones who understand the creative process from the inside.
+            Oversaw Elite Daily's full branded content operation — from pre-sale ideation to post-sale execution. Led market strategy and new product ideation, creating first-to-market content formats and partnership models. Earlier in my tenure, worked as Senior Editor before moving into a commercial leadership role, a transition that defined my career: I learned that the best salespeople and marketers are the ones who understand the creative process from the inside. Elite Daily was subsequently acquired by Bustle Digital Group.
           </div>
           <div class="exp-tags">
             <span class="tag">Branded Content</span>
@@ -555,95 +313,67 @@
 
 <hr class="divider">
 
-<!-- ═══ SKILLS ═════════════════════════════════════════════════════ -->
+<!-- Skills -->
 <section id="skills">
   <div class="section-inner">
     <div class="section-label reveal visible" style="transition-delay: 130ms;">Core competencies</div>
     <h2 class="section-title reveal visible" style="transition-delay: 195ms;">The full stack</h2>
-    <p class="section-sub reveal visible" style="transition-delay: 0ms;">
-      A skill set built across two distinct but deeply complementary disciplines — creative strategy and commercial execution.
-    </p>
+    <p class="section-sub reveal visible" style="transition-delay: 0ms;">A skill set built across two distinct but deeply complementary disciplines — creative strategy and commercial execution.</p>
     <div class="skills-grid">
       <div class="skill-item reveal visible" style="transition-delay: 65ms;">
         <div class="skill-icon">🤝</div>
-        <div>
-          <div class="skill-name">Enterprise Sales</div>
-          <div class="skill-sub">Complex, multi-stakeholder deals</div>
-        </div>
+        <div><div class="skill-name">Enterprise Sales</div><div class="skill-sub">Complex, multi-stakeholder deals</div></div>
       </div>
       <div class="skill-item reveal visible" style="transition-delay: 130ms;">
         <div class="skill-icon">📣</div>
-        <div>
-          <div class="skill-name">Brand Marketing</div>
-          <div class="skill-sub">Narrative, identity, positioning</div>
-        </div>
+        <div><div class="skill-name">Brand Marketing</div><div class="skill-sub">Narrative, identity, positioning</div></div>
       </div>
       <div class="skill-item reveal visible" style="transition-delay: 195ms;">
         <div class="skill-icon">✍️</div>
-        <div>
-          <div class="skill-name">Content Strategy</div>
-          <div class="skill-sub">Editorial, thought leadership</div>
-        </div>
+        <div><div class="skill-name">Content Strategy</div><div class="skill-sub">Editorial, thought leadership</div></div>
       </div>
       <div class="skill-item reveal visible" style="transition-delay: 0ms;">
         <div class="skill-icon">🎯</div>
-        <div>
-          <div class="skill-name">GTM Strategy</div>
-          <div class="skill-sub">Launch, growth, positioning</div>
-        </div>
+        <div><div class="skill-name">GTM Strategy</div><div class="skill-sub">Launch, growth, positioning</div></div>
       </div>
       <div class="skill-item reveal visible" style="transition-delay: 65ms;">
         <div class="skill-icon">🏢</div>
-        <div>
-          <div class="skill-name">Employer Branding</div>
-          <div class="skill-sub">Talent marketing, culture</div>
-        </div>
+        <div><div class="skill-name">Employer Branding</div><div class="skill-sub">Talent marketing, culture</div></div>
       </div>
-      <div class="skill-item reveal visible" style="transition-delay: 130ms;">
+      <div class="skill-item reveal" style="transition-delay: 130ms;">
+        <div class="skill-icon">📈</div>
+        <div><div class="skill-name">Lead Generation</div><div class="skill-sub">B2B demand, pipeline</div></div>
+      </div>
+      <div class="skill-item reveal" style="transition-delay: 195ms;">
         <div class="skill-icon">📊</div>
-        <div>
-          <div class="skill-name">Account Management</div>
-          <div class="skill-sub">Executive relationships, growth</div>
-        </div>
+        <div><div class="skill-name">Account Management</div><div class="skill-sub">Executive relationships, growth</div></div>
       </div>
-      <div class="skill-item reveal visible" style="transition-delay: 195ms;">
-        <div class="skill-icon">💡</div>
-        <div>
-          <div class="skill-name">Consulting</div>
-          <div class="skill-sub">Strategic advisory, solutions</div>
-        </div>
-      </div>
-      <div class="skill-item reveal visible" style="transition-delay: 0ms;">
+      <div class="skill-item reveal" style="transition-delay: 0ms;">
         <div class="skill-icon">🌐</div>
-        <div>
-          <div class="skill-name">Partnerships</div>
-          <div class="skill-sub">Cross-functional, ecosystem</div>
-        </div>
+        <div><div class="skill-name">Partnerships</div><div class="skill-sub">Cross-functional, ecosystem</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ WHY ANTHROPIC ══════════════════════════════════════════════ -->
+<!-- Why Anthropic -->
 <section id="why" class="why">
   <div class="section-inner">
-    <div class="section-label reveal visible" style="transition-delay: 65ms;">Why Anthropic</div>
-    <h2 class="section-title reveal visible" style="transition-delay: 130ms;">This is where my story<br>leads next</h2>
-    <p class="section-sub reveal visible" style="transition-delay: 195ms;">
-      I didn't end up in enterprise AI sales by accident. My entire career has been building toward the intersection of compelling storytelling and high-stakes commercial outcomes — and Anthropic is exactly that intersection.
-    </p>
+    <div class="section-label reveal" style="transition-delay: 65ms;">Why Anthropic</div>
+    <h2 class="section-title reveal" style="transition-delay: 130ms;">This is where my story<br>leads next</h2>
+    <p class="section-sub reveal" style="transition-delay: 195ms;">I didn't end up in enterprise AI sales by accident. My entire career has been building toward the intersection of compelling storytelling and high-stakes commercial outcomes — and Anthropic is exactly that intersection.</p>
     <div class="why-grid">
-      <div class="why-card reveal visible" style="transition-delay: 0ms;">
+      <div class="why-card reveal" style="transition-delay: 0ms;">
         <div class="why-card-icon">🧠</div>
         <h3>I can sell what most people can't explain</h3>
-        <p>AI is a complex, fast-moving category that requires buyers to trust both the technology and the team behind it. My background — starting in creative and moving through consulting into sales — means I know how to translate technical concepts into human stories that build conviction and close deals.</p>
+        <p>AI is a complex, fast-moving category that requires buyers to trust both the technology and the team behind it. My background — starting in creative and moving through B2B marketing into sales — means I know how to translate complex concepts into human stories that build conviction and close deals.</p>
       </div>
-      <div class="why-card reveal visible" style="transition-delay: 65ms;">
+      <div class="why-card reveal" style="transition-delay: 65ms;">
         <div class="why-card-icon">🚀</div>
         <h3>I've grown with a category-defining company</h3>
         <p>I joined LinkedIn before it was obvious that professional content marketing would become a $2B+ industry. I helped build the case internally and externally. I see the same potential in Anthropic's enterprise motion — and I want to be in the room where that story is written.</p>
       </div>
-      <div class="why-card reveal visible" style="transition-delay: 130ms;">
+      <div class="why-card reveal" style="transition-delay: 130ms;">
         <div class="why-card-icon">🎯</div>
         <h3>Enterprise AI buyers are my people</h3>
         <p>I've spent years working with Apple, AT&amp;T, and Salesforce — organizations with sophisticated procurement, long deal cycles, and deep internal stakeholder complexity. These are exactly the kinds of accounts Anthropic is targeting at scale, and I know how to navigate them.</p>
@@ -652,55 +382,36 @@
   </div>
 </section>
 
-<!-- ═══ CONTACT ════════════════════════════════════════════════════ -->
+<!-- Contact -->
 <section id="contact" class="contact">
   <div class="section-inner contact-inner">
-    <div class="section-label reveal visible" style="transition-delay: 195ms;">Let's talk</div>
-    <h2 class="section-title reveal visible" style="transition-delay: 0ms;">Ready when you are</h2>
-    <p class="contact-body reveal visible" style="transition-delay: 65ms;">
-      I'd love to explore how my background in creative, brand, and enterprise sales can contribute to what Anthropic is building. Whether you're hiring now or building a pipeline, I'm happy to connect.
-    </p>
-    <div class="contact-actions reveal visible" style="transition-delay: 130ms;">
+    <div class="section-label reveal" style="transition-delay: 195ms;">Let's talk</div>
+    <h2 class="section-title reveal" style="transition-delay: 0ms;">Ready when you are</h2>
+    <p class="contact-body reveal" style="transition-delay: 65ms;">I'd love to explore how my background in creative, brand, B2B marketing, and enterprise sales can contribute to what Anthropic is building. Whether you're hiring now or building a pipeline, I'm happy to connect.</p>
+    <div class="contact-actions reveal" style="transition-delay: 130ms;">
       <a href="mailto:michaelabordieri@gmail.com" class="btn-primary">
         Email me
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>
       </a>
       <a href="https://www.linkedin.com/in/bordieri/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn ↗</a>
     </div>
-    <p class="contact-email reveal visible" style="transition-delay: 195ms;">
-      Or reach me at <a href="mailto:michaelabordieri@gmail.com">michaelabordieri@gmail.com</a>
-    </p>
+    <p class="contact-email reveal" style="transition-delay: 195ms;">Or reach me at <a href="mailto:michaelabordieri@gmail.com">michaelabordieri@gmail.com</a></p>
   </div>
 </section>
 
-<!-- ═══ FOOTER ═════════════════════════════════════════════════════ -->
 <footer>
   <span class="footer-name">Michael Bordieri</span>
   <span>Los Angeles, CA · Built for Anthropic · 2026</span>
 </footer>
 
-<!-- ═══ SCRIPTS ════════════════════════════════════════════════════ -->
 <script>
   const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 20);
-  }, { passive: true });
-
+  window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 20); }, { passive: true });
   const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        observer.unobserve(e.target);
-      }
-    });
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
   }, { threshold: 0.1 });
-
-  document.querySelectorAll('.reveal').forEach((el, i) => {
-    el.style.transitionDelay = `${(i % 4) * 65}ms`;
-    observer.observe(el);
-  });
+  document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 65}ms`; observer.observe(el); });
 </script>
-
 
 
 </body></html>
